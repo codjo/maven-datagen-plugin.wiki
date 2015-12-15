@@ -1,5 +1,4 @@
-{excerpt}
-Plugin Maven2 appelant [[codjo-datagen]] pour générer le code client, serveur et SQL à partir des fichiers Datagen.{excerpt}
+Plugin Maven2 appelant [[codjo-datagen]] pour générer le code client, serveur et SQL à partir des fichiers Datagen.
 
 ## Goals
 
